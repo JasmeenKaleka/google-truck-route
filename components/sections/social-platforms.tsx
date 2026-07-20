@@ -5,7 +5,7 @@ import { Section } from "@/components/ui/section";
 
 const platforms = [
   { name: "YouTube", href: brand.youtube, icon: Youtube, text: "Full trucking education videos and road commentary." },
-  { name: "WhatsApp", href: brand.whatsapp, icon: MessageCircle, text: "Channel updates for drivers who prefer direct mobile feeds." },
+  { name: "WhatsApp", href: brand.whatsapp, icon: MessageCircle, text: "Daily Updates, Industry News & Weather Alerts." },
   { name: "Instagram", href: brand.instagram, icon: Instagram, text: "Short clips, road moments, and creator updates." },
   { name: "TikTok", href: brand.tiktok, icon: Music2, text: "Fast trucking insights for mobile-first viewing." },
   { name: "Facebook", href: brand.facebook, icon: Facebook, text: "Community sharing and platform updates." }

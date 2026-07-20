@@ -1,7 +1,7 @@
 import Image from "next/image";
-import { ArrowRight, CalendarDays, MapPin, Users, Youtube } from "lucide-react";
+import { ArrowRight, Eye, MapPin, Youtube } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { brand } from "@/lib/content";
+import { audienceMetric, brand } from "@/lib/content";
 
 export function Hero() {
   return (
@@ -37,11 +37,10 @@ export function Hero() {
             </Button>
           </div>
         </div>
-        <div className="grid gap-3 sm:grid-cols-3 lg:grid-cols-1">
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
           {[
-            { label: "Subscribers", value: brand.subscribers, icon: Users },
-            { label: "Country", value: brand.country, icon: MapPin },
-            { label: "Joined", value: brand.joined, icon: CalendarDays }
+            { label: audienceMetric.label, value: audienceMetric.value, icon: Eye },
+            { label: "Location", value: brand.location, icon: MapPin }
           ].map((metric) => {
             const Icon = metric.icon;
             return (

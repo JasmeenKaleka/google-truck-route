@@ -11,22 +11,34 @@ import {
 
 export const brand = {
   name: "Google Truck Route",
-  country: "Canada",
-  joined: "22 Nov 2012",
+  location: "North America",
+  totalViews: "",
   subscribers: "2.45K+",
   email: "calgarylife22@gmail.com",
   youtube: "https://www.youtube.com/@googletruckroute",
   whatsapp: "https://whatsapp.com/channel/0029VaEm1Zc5Ui2QSG0z780e",
   instagram: "https://instagram.com/googletruckroute",
   tiktok: "https://tiktok.com/@googletruckroute",
-  facebook: "https://facebook.com/share/17SNgUJsSh"
+  facebook: "https://facebook.com/share/17SNgUJsSh",
+  tvcWebsite: "https://example.com/tvc"
 };
+
+export const site = {
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://google-truck-route.vercel.app",
+  description: "Practical trucking education, consultation, and industry updates for drivers across North America.",
+  supportEmail: brand.email
+};
+
+export const audienceMetric = brand.totalViews
+  ? { label: "Total Views", value: brand.totalViews }
+  : { label: "Subscribers", value: brand.subscribers };
 
 export const navItems = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
   { href: "/videos", label: "Videos" },
   { href: "/insights", label: "Insights" },
+  { href: "/dispatch-course", label: "Dispatch Course" },
   { href: "/consultation", label: "Consultation" },
   { href: "/contact", label: "Contact" }
 ];

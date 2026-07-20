@@ -14,7 +14,7 @@ export default function ContactPage() {
           <p className="text-sm font-bold uppercase tracking-[0.18em] text-[#FF7A00]">Direct email</p>
           <a href={`mailto:${brand.email}`} className="mt-3 block break-words font-heading text-2xl font-black text-white">{brand.email}</a>
           <p className="mt-5 text-sm leading-6 text-slate-400">
-            The current build is frontend only. The form intentionally opens your email client instead of pretending a backend exists.
+            The form validates requests server-side and can send through Resend when production environment variables are configured.
           </p>
         </div>
         <ContactForm />

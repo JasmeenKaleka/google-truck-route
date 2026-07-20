@@ -1,3 +1,4 @@
+import { CalendlyConsultation } from "@/components/calendly-consultation";
 import { ContactForm } from "@/components/contact-form";
 import { Section } from "@/components/ui/section";
 
@@ -20,6 +21,9 @@ export default function ConsultationPage() {
           </div>
         </div>
         <ContactForm mode="consultation" />
+      </div>
+      <div className="mt-8">
+        <CalendlyConsultation />
       </div>
     </Section>
   );

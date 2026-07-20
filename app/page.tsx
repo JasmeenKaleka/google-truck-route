@@ -1,9 +1,12 @@
 import { FeaturedVideos } from "@/components/sections/featured-videos";
 import { Hero } from "@/components/sections/hero";
 import { SocialPlatforms } from "@/components/sections/social-platforms";
+import { SupportUsSection } from "@/components/sections/support-us";
 import { Testimonials } from "@/components/sections/testimonials";
 import { TopicGrid } from "@/components/sections/topic-grid";
 import { ConsultationCta } from "@/components/sections/cta";
+import { TvcSection } from "@/components/sections/tvc";
+import { WhatsappUpdates } from "@/components/sections/whatsapp-updates";
 import { Button } from "@/components/ui/button";
 import { brand } from "@/lib/content";
 
@@ -30,7 +33,10 @@ export default function HomePage() {
       </section>
       <FeaturedVideos />
       <TopicGrid />
+      <TvcSection />
       <ConsultationCta />
+      <WhatsappUpdates />
+      <SupportUsSection />
       <Testimonials />
       <SocialPlatforms />
     </>
